@@ -22,13 +22,6 @@ shipyard "Advanced Northern Marauders"
 	"Marauder Carrier"
 	"Marauder Carrier (Weapons)"
 	"Marauder Cruiser"
-	"Marauder Cruiser (Weapons)"
-	
-shipyard "Southern Marauders"
-	"Cutthroat"
-	"Scrapper"
-	"Marauder Barb"	
-	"Marauder Osprey"	
 	"Marauder Hauler"
 	"Marauder Hauler B"
 	"Marauder Sparrow"	
@@ -75,20 +68,6 @@ shipyard "Advanced Core Marauders"
 	"Marauder Quicksilver (Weapons) (Safe)"
 	"Marauder Protector"
 	"Marauder Vanguard"	
-	
-shipyard "Northern Modified"
-
-shipyard "Advanced Northern Modified"
-
-shipyard "Southern Modified"
-
-shipyard "Advanced Southern Modified"
-
-
-
-shipyard "Core Modified"
-
-shipyard "Advanced Core Modified"
 
 shipyard "Kraz Modified"
 	"Modified Aerie"
@@ -110,8 +89,77 @@ shipyard "Kraz Modified"
 	"Modified Roost"
 	"Modified Saber"
 	"Modified Skein"
+	"Marauder Firebird"
+	"Marauder Firebird (Engines)"
+	"Marauder Firebird (Weapons)"
+	"Marauder Raven"
+	"Marauder Raven (Engines)"
+	"Marauder Raven (Weapons)"
+	"Scrapper"
+	"Marauder Firebird"
+	"Marauder Raven (Alien Artifact)"
+	"Marauder Frigate"
+	"Marauder Sparrow"
+	"Marauder Leviathan"
+	"Marauder Leviathan (Engines)"
+	"Marauder Leviathan (Weapons)"
+	"Valkyrie"
+	"Mammoth"
+	"Marauder Behemoth"
+	"Marauder Behemoth (Weapons)"
+	"Marauder Carrier"
+	"Marauder Carrier (Weapons)"
+	"Marauder Cruiser"
+	"Marauder Hauler"
+	"Marauder Hauler B"
+	"Marauder Sparrow"	
+	"Marauder Falcon"
+	"Marauder Falcon (Engines)"
+	"Marauder Falcon (Weapons)"
+	"Nighthawk"
+	"Bulwark"
+	"Marauder Falcon (Atrocity)"
+	"Marauder Argosy"
+	"Marauder Bastion"
+	"Marauder Hauler C"
+	"Marauder Hauler (engines)"
+	"Marauder Hauler (weapons)"	
+	"Marauder Bounder"
+	"Marauder Bounder (Engines)"
+	"Marauder Bounder (Weapons)"
+	"Marauder Manta"
+	"Marauder Manta (Engines)"
+	"Marauder Manta (Weapons)"
+	"Marauder Quicksilver"
+	"Marauder Quicksilver (Engines)"
+	"Marauder Quicksilver (Weapons)"
+	"Marauder Splinter"
+	"Marauder Splinter (Engines)"
+	"Marauder Splinter (Weapons)"
+	"Scrapper"
+	"Marauder Bounder (Alien Artifact)"
+	"Marauder Quicksilver (Alien Artifact)"
+	"Marauder Wasp"
+	"Marauder Sparrow"
+	"Marauder Arrow"
+	"Marauder Arrow (Engines)"
+	"Marauder Arrow (Weapons)"
+	"Marauder Quicksilver (Safe)"
+	"Marauder Quicksilver (Engines) (Safe)"
+	"Marauder Arrow (Alien Artifact)"
+	"Marauder Quicksilver (Weapons) (Safe)"
+	"Marauder Protector"
+	"Marauder Vanguard"	
 
-
+mission "Kraz Shipyard Announcement"
+	priority
+	to offer
+		random > 1
+	on offer
+		conversation
+			`	As you walk into the spaceport a man hands you a pamphlet. It reads; "Ever wanted a ship that is more than what you can buy at a normal shipyard? Come to Rust! You can find the latest modified ships, including pre-owned models converted into better fighting, freighting, or ferrying machines!"`
+			`	Fine print at the bottom informs you that Modified and Marauder Ships Conglomerate is a wholly-owned subsidiary of Kraz Cybernetics.`
+				decline
 
 
 
